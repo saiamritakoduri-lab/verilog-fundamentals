@@ -11,7 +11,6 @@ Learning Verilog step by step - RTL design, testbenches and waveforms.
 - [ ] 06. Traffic Light Controller
 - [ ] 07. Synchronous FIFO
 
-Iske baad bada project: UART Transmitter + Receiver
 
 ## 01 - 4x1 Multiplexer
 
