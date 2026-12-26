@@ -2,6 +2,16 @@
 
 Learning Verilog step by step - RTL design, testbenches and waveforms.
 
+## Progress
+
+- [x] 01. 4x1 Multiplexer
+- [x] 02. ALU
+- [ ] 03. Up/Down Counter
+- [ ] 04. Shift Register
+- [ ] 05. Traffic Light FSM
+- [ ] 06. FIFO
+- [ ] 07. UART Transmitter
+
 ## 01 - 4x1 Multiplexer
 
 A 4x1 multiplexer selects one of the four inputs based on the select lines.
@@ -22,3 +32,28 @@ A 4x1 multiplexer selects one of the four inputs based on the select lines.
 
 ### RTL Diagram
 ![RTL Diagram](mux_rtl.png)
+
+## 02 - ALU
+
+A 4-bit ALU that performs arithmetic and logic operations based on the select lines.
+
+| Sel | Operation |
+| --- | --- |
+| 000 | Add |
+| 001 | Subtract |
+| 010 | AND |
+| 011 | OR |
+| 100 | XOR |
+| 101 | NOT |
+| 110 | Greater than |
+| 111 | Equal to |
+
+### Files
+- `alu.v` - RTL design
+- `alu_tb.v` - Testbench
+
+### Waveform
+![Waveform](alu_waveform.png)
+
+### RTL Diagram
+![RTL Diagram](alu_rtl.png)
