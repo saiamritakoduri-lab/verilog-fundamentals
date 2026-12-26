@@ -1,16 +1,17 @@
 # Verilog Fundamentals
 
 Learning Verilog step by step - RTL design, testbenches and waveforms.
-
 ## Progress
 
-- [x] 01. 4x1 Multiplexer
-- [x] 02. ALU
-- [ ] 03. Up/Down Counter
-- [ ] 04. Shift Register
-- [ ] 05. Traffic Light FSM
-- [ ] 06. FIFO
-- [ ] 07. UART Transmitter
+- [x] 01. Multiplexer
+- [x] 02. ALU 4-bit
+- [ ] 03. Counter
+- [ ] 04. Universal Shift Register
+- [ ] 05. FSM 1011 Detector
+- [ ] 06. Traffic Light Controller
+- [ ] 07. Synchronous FIFO
+
+Iske baad bada project: UART Transmitter + Receiver
 
 ## 01 - 4x1 Multiplexer
 
