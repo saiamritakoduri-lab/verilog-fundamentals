@@ -72,7 +72,10 @@ A 4-bit synchronous up counter with reset and enable. It counts from 0 to 15 and
 - `counter_tb.v` - Testbench
 
 ### Waveform
-![Waveform](03_Counter/counter_waveform.png)
+### Waveform
+![Waveform](counter_waveform.png)
 
 ### RTL Diagram
-![RTL Diagram](03_Counter/counter_rtl.png)
+![RTL Diagram](counter_rtl.png)
+
+
