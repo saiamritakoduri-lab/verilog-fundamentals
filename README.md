@@ -8,8 +8,8 @@ Learning Verilog step by step - RTL design, testbenches and waveforms.
 - [x] 03. Counter
 - [X] 04. Universal Shift Register
 - [X] 05. FSM 1011 Detector
-- [ ] 06. Traffic Light Controller
-- [ ] 07. Synchronous FIFO
+- [X] 06. Traffic Light Controller
+- [X] 07. Synchronous FIFO
 
 ## 01 - 4x1 Multiplexer
 
@@ -119,5 +119,48 @@ A Moore FSM that detects the sequence 1011 in a serial input stream. Overlapping
 
 ### RTL Diagram
 ![RTL Diagram](fsm_1011_rtl.png)
+## 06 - Traffic Light Controller (TLC)
+
+A 4-state FSM based traffic light controller for a highway and a side road. Green stays for 10 clock cycles and yellow for 3 clock cycles.
+
+| State | Highway | Side Road |
+| --- | --- | --- |
+| S0 | Green | Red |
+| S1 | Yellow | Red |
+| S2 | Red | Green |
+| S3 | Red | Yellow |
+
+### Files
+- `TLC.v` - RTL design
+- `TLC_tb.v` - Testbench
+
+### Waveform
+![Waveform](TLC_waveform.png)
+
+### RTL Diagram
+![RTL Diagram](TLC_rtl.png)
+
+## 07 - Synchronous FIFO
+
+An 8x8 synchronous FIFO (8 locations, 8-bit data) using read and write pointers with a counter to generate full and empty flags. Data written first is read out first.
+
+| Signal | Description |
+| --- | --- |
+| wr_en | Write enable |
+| rd_en | Read enable |
+| din | Data input |
+| dout | Data output |
+| full | High when FIFO has 8 entries |
+| empty | High when FIFO has 0 entries |
+
+### Files
+- `FIFO.v` - RTL design
+- `FIFO_tb.v` - Testbench
+
+### Waveform
+![Waveform](fifo_waveform.png)
+
+### RTL Diagram
+![RTL Diagram](fifo_rtl.png)
 
 
