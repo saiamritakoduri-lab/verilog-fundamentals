@@ -6,8 +6,8 @@ Learning Verilog step by step - RTL design, testbenches and waveforms.
 - [x] 01. Multiplexer
 - [x] 02. ALU 4-bit
 - [x] 03. Counter
-- [ ] 04. Universal Shift Register
-- [ ] 05. FSM 1011 Detector
+- [X] 04. Universal Shift Register
+- [X] 05. FSM 1011 Detector
 - [ ] 06. Traffic Light Controller
 - [ ] 07. Synchronous FIFO
 
@@ -71,7 +71,7 @@ A 4-bit synchronous up counter with reset and enable. It counts from 0 to 15 and
 - `counter.v` - RTL design
 - `counter_tb.v` - Testbench
 
-### Waveform
+
 ### Waveform
 ![Waveform](counter_waveform.png)
 
